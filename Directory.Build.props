@@ -18,8 +18,8 @@
   </PropertyGroup>
   
   <PropertyGroup>
-    <MicrosoftPackagesVersion>[10.0.0, 11)</MicrosoftPackagesVersion>
-    <LaraueCoreExtensionsHostingVersion>[10.5.0, 11]</LaraueCoreExtensionsHostingVersion>
+    <MicrosoftPackagesVersion>[11.0.0, 12)</MicrosoftPackagesVersion>
+    <LaraueCoreExtensionsHostingVersion>[11.0.0, 12)</LaraueCoreExtensionsHostingVersion>
     <AngleSharpVersion>[1.0.0, 2)</AngleSharpVersion>
     <PuppeterSharpVersion>[20.0.0, 21)</PuppeterSharpVersion>
   </PropertyGroup>
